@@ -1,6 +1,8 @@
 Lara Poves Martínez
 
-# Curso 2021-2022 asignatura sensores y actuadores URJC
+# Curso 2021-2022 sensores y actuadores URJC
+
+Aquí recopilaremos los contenidos aprendidos durante el desarrollo de las prácticas de la asignatura.
 
 ## Práctica 3 
 
